@@ -9,13 +9,15 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/relief.jpg" width="23%" alt="柔光主题，暖白纸面上是靠左的时间和日期">
-  <img src="docs/screenshots/white.jpg" width="23%" alt="素白主题，纯色背景和居中时钟">
-  <img src="docs/screenshots/dawn.jpg" width="23%" alt="晨光主题，日出山景下方显示应用名">
-  <img src="docs/screenshots/dusk.jpg" width="23%" alt="暮色主题，月夜山景和深色桌面">
+  <img src="docs/screenshots/classic/relief.jpg" width="23%" alt="柔光主题，暖白纸面上是靠左的时间和日期">
+  <img src="docs/screenshots/classic/white.jpg" width="23%" alt="素白主题，纯色背景和居中时钟">
+  <img src="docs/screenshots/classic/dawn.jpg" width="23%" alt="晨光主题，日出山景下方显示应用名">
+  <img src="docs/screenshots/classic/dusk.jpg" width="23%" alt="暮色主题，月夜山景和深色桌面">
 </p>
 
 <p align="center">柔光　·　素白　·　晨光　·　暮色</p>
+
+<p align="center">上图使用个人定制图标，公开版不附带这套图标。<a href="docs/screenshots/README.md">查看公开版截图</a></p>
 
 ## 安装与切换
 
@@ -38,7 +40,7 @@
 ## 常见问题
 
 - **会联网吗？** 汀桌面没有申请网络权限。应用检索在手机上完成，主题和图标排列也只保存在本机。[查看权限声明](app/AndroidManifest.xml)
-- **图标和截图一样吗？** 上图是公开版在手机上的实际效果，位置经过手动排列。汀桌面为部分系统电话、短信、日历和时钟提供内置图标，其他应用沿用手机上的图标。
+- **安装后会显示哪些图标？** 公开版为部分系统电话、短信、日历和时钟提供内置图标，其他应用沿用手机上的图标。主屏和底栏的应用位置都能自己调整。
 - **能显示应用名吗？** 柔光和素白默认隐藏应用名，长按空白处，点「显示极简桌面的应用名」即可。全部应用列表始终显示名称。
 - **支持小组件吗？** 当前版本只有一页主屏，暂不支持小组件、文件夹、通知角标或单独的工作资料分区。每个应用包只显示一个入口。
 
@@ -46,4 +48,4 @@
 
 界面用 Kotlin 编写，布局和手势由 Rust 处理。[构建指南](docs/BUILD.md) 包含编译步骤、签名说明和源码导览。遇到问题可以[提交 Issue](https://github.com/jay3cx/ting-launcher/issues/new)，请附上机型、Android 版本和复现步骤。
 
-源码与原创背景采用 [MIT 许可证](LICENSE)。
+源码与原创背景采用 [MIT 许可证](LICENSE)。截图中的第三方图标和商标归各自权利人所有。
