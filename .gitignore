@@ -1,0 +1,16 @@
+/build/
+/art/target/
+.gradle/
+.idea/
+.DS_Store
+local.properties
+.env*
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.apk
+*.idsig
+*.aab
+*.log

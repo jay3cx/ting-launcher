@@ -1,0 +1,17 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="io.github.jay3cx.ting" android:versionName="1.4.1" android:versionCode="6">
+  <uses-sdk android:minSdkVersion="33" android:targetSdkVersion="34"/>
+  <queries>
+    <intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent>
+  </queries>
+  <application android:label="汀桌面 · Ting" android:icon="@drawable/i_ting" android:theme="@style/Ting"
+      android:allowBackup="false" android:extractNativeLibs="true" android:enableOnBackInvokedCallback="true" android:supportsRtl="true">
+    <activity android:name=".Home" android:exported="true" android:launchMode="singleTask" android:excludeFromRecents="true"
+        android:screenOrientation="portrait" android:stateNotNeeded="true" android:windowSoftInputMode="adjustResize">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN"/>
+        <category android:name="android.intent.category.HOME"/>
+        <category android:name="android.intent.category.DEFAULT"/>
+      </intent-filter>
+    </activity>
+  </application>
+</manifest>

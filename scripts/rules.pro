@@ -1,0 +1,6 @@
+-dontwarn java.lang.invoke.**
+-dontwarn org.jetbrains.annotations.**
+-dontwarn org.intellij.lang.annotations.**
+-keep public class io.github.jay3cx.ting.Home { public <init>(); native <methods>; }
+-keepclassmembers class * extends android.app.Activity { public *; protected *; }
+-keepattributes *Annotation*

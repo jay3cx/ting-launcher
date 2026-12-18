@@ -1,0 +1,8 @@
+9c160024fb84cfaae2ebe40e2b2358b29497e8153f62a1ba61e253d3aab5e86b kotlin-compiler.jar https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-compiler/2.1.20/kotlin-compiler-2.1.20.jar
+3277ac102ae17aad10a55abec75ff5696c8d109790396434b496e75087854203 kotlin-reflect.jar https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-reflect/1.6.10/kotlin-reflect-1.6.10.jar
+ae4397fbb3aa2a1ada09290e753bba99a4114548977c3115526b9958f4cb1a04 kotlin-script-runtime.jar https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-script-runtime/2.1.20/kotlin-script-runtime-2.1.20.jar
+1bcc74e8ce84e2c25eaafde10f1248349cce3062b6e36978cbeec610db1e930a kotlin-stdlib.jar https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.1.20/kotlin-stdlib-2.1.20.jar
+9860906a1937490bf5f3b06d2f0e10ef451e65b95b269f22daf68a3d1f5065c5 kotlinx-coroutines-core-jvm.jar https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.8.0/kotlinx-coroutines-core-jvm-1.8.0.jar
+ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478 annotations.jar https://repo.maven.apache.org/maven2/org/jetbrains/annotations/13.0/annotations-13.0.jar
+c5fd725bffab51846bf3c77db1383c60aaaebfe1b7fe2f00d23fe1b7df0a439d trove4j.jar https://repo.maven.apache.org/maven2/org/jetbrains/intellij/deps/trove4j/1.0.20200330/trove4j-1.0.20200330.jar
+4733945987ee0a840fafc34080b135259e01678412e07212b23f706334290294 r8.jar https://dl.google.com/dl/android/maven2/com/android/tools/r8/8.5.35/r8-8.5.35.jar
