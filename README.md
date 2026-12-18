@@ -1,61 +1,49 @@
-# 汀桌面 · Ting Launcher
+<h1 align="center">汀桌面 · Ting Launcher</h1>
 
-轻量的 Android 启动器，使用 Kotlin 和 Rust 编写。主屏放 16 个应用，底栏再放 4 个，上滑查看全部应用。无需 root、联网或额外的后台服务。
+<p align="center">轻量的 Android 桌面。常用应用放一屏，偶尔用的下滑搜拼音。</p>
 
-Android 13+ · ARM64 · 中文界面 · [MIT](LICENSE)
+<p align="center">
+  <strong><a href="https://github.com/jay3cx/ting-launcher/releases/download/v1.4.1/Ting-1.4.1-arm64.apk">下载 APK · 525 KiB</a></strong>
+  &nbsp; · &nbsp; <a href="https://github.com/jay3cx/ting-launcher/releases/tag/v1.4.1">v1.4.1 发布说明</a>
+  &nbsp; · &nbsp; <a href="docs/BUILD.md">从源码构建</a>
+</p>
 
-| 柔光 | 素白 | 晨光 | 暮色 |
-| :---: | :---: | :---: | :---: |
-| ![暖白色纸面弧线](docs/relief.jpg) | ![纯色暖白背景](docs/white.svg) | ![晨光中的山与帆](docs/dawn.jpg) | ![暮色中的山与帆](docs/night.jpg) |
+<p align="center">
+  <img src="docs/screenshots/relief.jpg" width="23%" alt="柔光主题，暖白纸面上是靠左的时间和日期">
+  <img src="docs/screenshots/white.jpg" width="23%" alt="素白主题，纯色背景和居中时钟">
+  <img src="docs/screenshots/dawn.jpg" width="23%" alt="晨光主题，日出山景下方显示应用名">
+  <img src="docs/screenshots/dusk.jpg" width="23%" alt="暮色主题，月夜山景和深色桌面">
+</p>
 
-四种主题的背景预览。柔光和素白默认隐藏主屏应用名，应用列表始终显示名称。
+<p align="center">柔光　·　素白　·　晨光　·　暮色</p>
 
-## 日常操作
+## 安装与切换
 
-| 操作 | 效果 |
-| --- | --- |
-| 上滑或左滑 | 查看应用列表 |
-| 下滑或点放大镜 | 搜索应用名称、包名或拼音 |
-| 点时间或日期 | 打开时钟或日历 |
-| 长按应用 | 移动位置、放到主屏或查看应用信息 |
-| 长按主屏空白处 | 切换主题、显示应用名或选择其他默认桌面 |
+适用于 **Android 13 及以上的 ARM64 竖屏手机**。中文界面，无需 Root。
 
-应用图标来自设备上已安装的应用。部分系统日历和时钟使用随时间变化的本地图标。搜索通过系统 ICU 处理拼音，识别结果取决于手机提供的转写规则。主题和排列保存在本机。
+1. 用手机下载并安装 [Ting-1.4.1-arm64.apk](https://github.com/jay3cx/ting-launcher/releases/download/v1.4.1/Ting-1.4.1-arm64.apk)。
+2. 打开系统设置，搜索「默认桌面」或「桌面应用」，选择 **汀桌面 · Ting**。
+3. 回到主屏，长按空白处，点「桌面主题」试试四种风格。
 
-目前面向竖屏手机，每个应用包显示一个入口。暂未支持文件夹、桌面小组件、工作资料分区或通知角标。
+想换回去？长按主屏空白处，点「系统默认桌面」，选回原来的桌面即可。部分厂商会限制第三方桌面。
 
-## 从源码构建
+## 一屏怎么用
 
-使用 macOS 或 Linux 的命令行环境，准备 JDK 17、Rust stable（通过 rustup 安装）、Android SDK 命令行工具，以及 `curl`、`openssl`、`zip`、`unzip` 和 `sha256sum` 或 `shasum`。将 `JAVA_HOME` 和 `ANDROID_HOME` 设为对应的绝对路径。
+**把常用的放在顺手的位置。** 主屏有 4 × 4 个位置，底栏还有 4 个。上滑或左滑查看全部应用，长按一个应用，选「放到主屏幕」再点目标位置。已经在主屏上的两个应用可以用「移动位置」互换。
 
-```sh
-git clone https://github.com/jay3cx/ting-launcher.git
-cd ting-launcher
-sdkmanager --sdk_root="$ANDROID_HOME" "platforms;android-34" "build-tools;35.0.0" "platform-tools"
-rustup target add aarch64-linux-android
-./build.sh
-./scripts/check-apk.sh
-```
+**下滑，输入两个字母。** 试试 `sz`，可以同时找到「设置」和「时钟」。要直接打开时钟，输入 `shizhong`，只剩一个结果时按键盘上的搜索键即可。也可以搜中文名或包名。拼音匹配使用手机自带的转写规则，结果可能因系统而异。
 
-首次构建会下载 [固定版本的编译工具](scripts/dependencies.txt) 并校验 SHA-256。Rust 图形生成器的依赖由 [Cargo.lock](art/Cargo.lock) 锁定。脚本先运行布局、手势和位置分配测试，随后生成 `build/Ting.apk`。检查脚本验证签名、对齐、包名、权限、主题资源和 JNI 符号。
+**点时间打开时钟，点日期打开日历。** 部分系统时钟和日历的图标也会随时间更新。
 
-本地签名密钥保存在 `${XDG_CONFIG_HOME:-$HOME/.config}/ting-launcher/`。请妥善保管，用同一把密钥签名才能覆盖更新。不要将这个目录提交到仓库。
+## 常见问题
 
-## 安装和切换
+- **会联网吗？** 汀桌面没有申请网络权限。应用检索在手机上完成，主题和图标排列也只保存在本机。[查看权限声明](app/AndroidManifest.xml)
+- **图标和截图一样吗？** 上图是公开版在手机上的实际效果，位置经过手动排列。汀桌面使用你已安装的应用图标，不附带第三方图标包。
+- **能显示应用名吗？** 柔光和素白默认隐藏应用名，长按空白处，点「显示极简桌面的应用名」即可。全部应用列表始终显示名称。
+- **支持小组件吗？** 当前版本只有一页主屏，暂不支持小组件、文件夹、通知角标或单独的工作资料分区。每个应用包只显示一个入口。
 
-将 APK 传到手机安装，或在已授权调试的设备上执行以下命令。
+## 参与开发
 
-```sh
-"$ANDROID_HOME/platform-tools/adb" install -r build/Ting.apk
-```
+界面用 Kotlin 编写，布局和手势由 Rust 处理。[构建指南](docs/BUILD.md) 包含编译步骤、签名说明和源码导览。遇到问题可以[提交 Issue](https://github.com/jay3cx/ting-launcher/issues/new)，请附上机型、Android 版本和复现步骤。
 
-在系统设置中找到「默认应用 → 桌面应用」，选择「汀桌面 · Ting」。应用包名为 `io.github.jay3cx.ting`。部分设备会限制第三方桌面。需要切回原桌面时，长按主屏空白处，点「系统默认桌面」。
-
-## 源码导览
-
-- [Home.kt](app/Home.kt) 管理 Android 生命周期、界面绘制、手势和本地设置。
-- [Catalog.kt](app/Catalog.kt) 处理动态磁贴和应用搜索。
-- [core.rs](native/core.rs) 计算布局、位置和手势。手机端通过 JNI 调用这个无需标准库的 Rust 模块。
-- [art](art/) 在构建时生成背景和矢量图标，手机仅加载当前主题所需资源。
-
-项目源码和原创背景使用 [MIT 许可证](LICENSE)。第三方依赖沿用各自的许可证。
+源码与原创背景采用 [MIT 许可证](LICENSE)。
