@@ -3,7 +3,7 @@ package io.github.jay3cx.ting
 import android.content.pm.ApplicationInfo
 import android.icu.text.Transliterator
 
-// Pin dynamic tiles only for known system providers. Other apps retain their own identity.
+// Restrict built-in artwork to known system apps. Never match on the display name.
 internal fun systemTile(pkg: String, flags: Int): String {
     if (flags and (ApplicationInfo.FLAG_SYSTEM or ApplicationInfo.FLAG_UPDATED_SYSTEM_APP) == 0)
         return ""
@@ -13,6 +13,13 @@ internal fun systemTile(pkg: String, flags: Int): String {
         "org.lineageos.etar" -> "date"
         "com.android.deskclock",
         "com.google.android.deskclock" -> "clock"
+        "com.android.dialer",
+        "com.google.android.dialer",
+        "com.samsung.android.dialer" -> "phone"
+        "com.android.messaging",
+        "com.android.mms",
+        "com.google.android.apps.messaging",
+        "com.samsung.android.messaging" -> "sms"
         else -> ""
     }
 }

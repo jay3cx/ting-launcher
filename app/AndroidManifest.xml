@@ -1,4 +1,4 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="io.github.jay3cx.ting" android:versionName="1.4.1" android:versionCode="6">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="io.github.jay3cx.ting" android:versionName="1.4.2" android:versionCode="7">
   <uses-sdk android:minSdkVersion="33" android:targetSdkVersion="34"/>
   <queries>
     <intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent>

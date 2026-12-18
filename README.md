@@ -3,8 +3,8 @@
 <p align="center">轻量的 Android 桌面。常用应用放一屏，偶尔用的下滑搜拼音。</p>
 
 <p align="center">
-  <strong><a href="https://github.com/jay3cx/ting-launcher/releases/download/v1.4.1/Ting-1.4.1-arm64.apk">下载 APK · 525 KiB</a></strong>
-  &nbsp; · &nbsp; <a href="https://github.com/jay3cx/ting-launcher/releases/tag/v1.4.1">v1.4.1 发布说明</a>
+  <strong><a href="https://github.com/jay3cx/ting-launcher/releases/download/v1.4.2/Ting-1.4.2-arm64.apk">下载 APK · 529 KiB</a></strong>
+  &nbsp; · &nbsp; <a href="https://github.com/jay3cx/ting-launcher/releases/tag/v1.4.2">v1.4.2 发布说明</a>
   &nbsp; · &nbsp; <a href="docs/BUILD.md">从源码构建</a>
 </p>
 
@@ -21,7 +21,7 @@
 
 适用于 **Android 13 及以上的 ARM64 竖屏手机**。中文界面，无需 Root。
 
-1. 用手机下载并安装 [Ting-1.4.1-arm64.apk](https://github.com/jay3cx/ting-launcher/releases/download/v1.4.1/Ting-1.4.1-arm64.apk)。
+1. 用手机下载并安装 [Ting-1.4.2-arm64.apk](https://github.com/jay3cx/ting-launcher/releases/download/v1.4.2/Ting-1.4.2-arm64.apk)。
 2. 打开系统设置，搜索「默认桌面」或「桌面应用」，选择 **汀桌面 · Ting**。
 3. 回到主屏，长按空白处，点「桌面主题」试试四种风格。
 
@@ -38,7 +38,7 @@
 ## 常见问题
 
 - **会联网吗？** 汀桌面没有申请网络权限。应用检索在手机上完成，主题和图标排列也只保存在本机。[查看权限声明](app/AndroidManifest.xml)
-- **图标和截图一样吗？** 上图是公开版在手机上的实际效果，位置经过手动排列。汀桌面使用你已安装的应用图标，不附带第三方图标包。
+- **图标和截图一样吗？** 上图是公开版在手机上的实际效果，位置经过手动排列。汀桌面为部分系统电话、短信、日历和时钟提供内置图标，其他应用沿用手机上的图标。
 - **能显示应用名吗？** 柔光和素白默认隐藏应用名，长按空白处，点「显示极简桌面的应用名」即可。全部应用列表始终显示名称。
 - **支持小组件吗？** 当前版本只有一页主屏，暂不支持小组件、文件夹、通知角标或单独的工作资料分区。每个应用包只显示一个入口。
 

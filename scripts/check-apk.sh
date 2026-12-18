@@ -18,7 +18,7 @@ unzip -q "$apk" -d "$tmp"
 for name in relief dawn night; do
     test -s "$tmp/res/drawable-nodpi-v4/$name.jpg"
 done
-for name in clock date ting; do
+for name in clock date phone sms ting; do
     test -s "$tmp/res/drawable/i_$name.xml"
 done
 for name in metric slot gesture; do

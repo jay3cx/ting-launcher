@@ -326,8 +326,8 @@ class Home : Activity() {
 
     private fun glyph(a: Entry): Drawable {
         return glyphs.getOrPut(a.pkg) {
-            if (a.art == "clock" || a.art == "date") getDrawable(drawable("i_" + a.art))!!
-            else original(a)
+            val id = if (a.art.isEmpty()) 0 else drawable("i_" + a.art)
+            if (id == 0) original(a) else getDrawable(id) ?: original(a)
         }
     }
 
